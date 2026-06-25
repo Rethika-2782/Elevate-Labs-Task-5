@@ -1,22 +1,51 @@
- # My Portfolio Website
+# 🌐 Personal Portfolio Website
 
-A personal portfolio site built as part of the ElevateLabs Web Development Internship — Task 5.
+A modern and responsive personal portfolio website developed as part of the ElevateLabs Web Development Internship (Task 5). This website serves as a digital portfolio to showcase my technical skills, projects, certifications, achievements, and educational background.
+
+## ✨ Features
+
+- Responsive design for all devices
+- Modern dark-themed UI
+- Smooth scrolling and animations
+- Interactive navigation menu
+- Project showcase section
+- Skills and certifications display
+- Contact information section
+- GitHub Pages deployment
+
+## 🛠️ Tech Stack
+
+- HTML5
+- CSS3
+- JavaScript (Vanilla JS)
+- Google Fonts (Syne & DM Sans)
+- GitHub Pages
 
 ## 🚀 Live Demo
- https://rethika-2782.github.io/Personal-Portfolio-Website-Elevate-Labs-Task-5/
 
-## 📁 Files
-- `index.html` — Main HTML structure
-- `style.css` — All styles (dark theme, responsive)
-- `script.js` — Scroll animations & nav highlighting
+🔗 https://rethika-2782.github.io/Personal-Portfolio-Website-Elevate-Labs-Task-5/
 
-## 🛠 Tech Stack
-- HTML5, CSS3, Vanilla JavaScript
-- Google Fonts (Syne + DM Sans)
-- Deployed via **GitHub Pages**
+## 📂 Project Structure
 
-## 📦 Deployment Steps
-1. Created repo named `yourusername.github.io`
-2. Pushed static files to `main` branch
-3. Enabled GitHub Pages in repo Settings → Pages
-4. Site live at  https://rethika-2782.github.io/Personal-Portfolio-Website-Elevate-Labs-Task-5/
+├── index.html
+├── style.css
+├── script.js
+└── assets/
+
+## 🎯 Internship Information
+
+**Organization:** ElevateLabs  
+**Program:** Web Development Internship  
+**Task:** Task 5 – Personal Portfolio Website
+
+## 👩‍💻 Author
+
+**Rethika S**
+
+Computer Science Engineering Student | Full Stack Developer | AI Enthusiast
+
+Passionate about building user-friendly web applications and innovative technology solutions.
+
+---
+
+⭐ If you like this project, feel free to star the repository!
